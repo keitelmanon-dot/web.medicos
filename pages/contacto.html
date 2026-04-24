@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto - MediCos</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo"><i class="fas fa-heartbeat"></i> MediCos</a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Contáctanos</h1>
+      <p>Estamos aquí para ayudarte. Agenda tu cita hoy mismo.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Info -->
+        <div class="contact-info">
+          <h2>Información de contacto</h2>
+          <p>Puedes comunicarte con nosotros a través de cualquiera de los siguientes medios. Respondemos en menos de 24 horas.</p>
+
+          <div class="contact-detail">
+            <div class="icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Dirección</h4>
+              <p>Av. Principal 123, Santo Domingo, República Dominicana</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="icon"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Teléfono</h4>
+              <p>+1 (809) 555-0000</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="icon"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Correo electrónico</h4>
+              <p>info@medicos.com</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="icon"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Horario de atención</h4>
+              <p>Lunes – Viernes: 8:00 AM – 8:00 PM<br>Sábado: 9:00 AM – 3:00 PM<br>Urgencias: 24/7</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="form-card">
+          <h2 style="margin-bottom:1.5rem;">Envíanos un mensaje</h2>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+              </div>
+              <div class="form-group">
+                <label for="apellido">Apellido</label>
+                <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+1 (809) 000-0000" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="especialidad">Especialidad de interés</label>
+              <select id="especialidad" name="especialidad">
+                <option value="">-- Selecciona una especialidad --</option>
+                <option>Cardiología</option>
+                <option>Neurología</option>
+                <option>Pediatría</option>
+                <option>Ortopedia</option>
+                <option>Oftalmología</option>
+                <option>Ginecología</option>
+                <option>Neumología</option>
+                <option>Cirugía General</option>
+                <option>Urgencias</option>
+                <option>Otra</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;">
+              Enviar mensaje
+            </button>
+
+            <div id="formSuccess" class="form-success">
+              <i class="fas fa-check-circle"></i> &nbsp;¡Mensaje enviado! Nos pondremos en contacto contigo pronto.
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../index.html" class="logo"><i class="fas fa-heartbeat"></i> MediCos</a>
+        <p>Centro médico especializado comprometido con tu salud y bienestar.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Santo Domingo</p>
+        <p><i class="fas fa-phone"></i> +1 (809) 555-0000</p>
+        <p><i class="fas fa-envelope"></i> info@medicos.com</p>
+      </div>
+      <div class="footer-social">
+        <h4>Redes sociales</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MediCos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

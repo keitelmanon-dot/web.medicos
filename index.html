@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MediCos - Centro Médico Especializado</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <i class="fas fa-heartbeat"></i> MediCos
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="active">Inicio</a></li>
+          <li><a href="pages/servicios.html">Servicios</a></li>
+          <li><a href="pages/equipo.html">Equipo</a></li>
+          <li><a href="pages/contacto.html">Contacto</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <h1>Tu salud es nuestra prioridad</h1>
+      <p>Atención médica especializada, personalizada y cercana para ti y tu familia.</p>
+      <div class="hero-buttons">
+        <a href="pages/contacto.html" class="btn btn-primary">Pedir cita</a>
+        <a href="pages/servicios.html" class="btn btn-outline">Nuestros servicios</a>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+  </section>
+
+  <!-- ========== STATS ========== -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-card">
+        <i class="fas fa-user-md"></i>
+        <h3 class="counter" data-target="25">0</h3>
+        <p>Especialistas</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-users"></i>
+        <h3 class="counter" data-target="8500">0</h3>
+        <p>Pacientes atendidos</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-award"></i>
+        <h3 class="counter" data-target="15">0</h3>
+        <p>Años de experiencia</p>
+      </div>
+      <div class="stat-card">
+        <i class="fas fa-stethoscope"></i>
+        <h3 class="counter" data-target="12">0</h3>
+        <p>Especialidades</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICIOS ========== -->
+  <section class="services section" id="servicios">
+    <div class="container">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <p class="section-subtitle">Contamos con especialidades médicas para cuidar de tu salud</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-heart"></i></div>
+          <h3>Cardiología</h3>
+          <p>Diagnóstico y tratamiento de enfermedades del corazón y sistema circulatorio.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-brain"></i></div>
+          <h3>Neurología</h3>
+          <p>Atención especializada del sistema nervioso central y periférico.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-child"></i></div>
+          <h3>Pediatría</h3>
+          <p>Cuidado integral de la salud de niños y adolescentes.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-bone"></i></div>
+          <h3>Ortopedia</h3>
+          <p>Tratamiento de huesos, articulaciones, músculos y ligamentos.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-eye"></i></div>
+          <h3>Oftalmología</h3>
+          <p>Cuidado y tratamiento de los ojos y la visión.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="service-card">
+          <div class="service-icon"><i class="fas fa-flask"></i></div>
+          <h3>Laboratorio</h3>
+          <p>Análisis clínicos y diagnóstico de laboratorio con tecnología avanzada.</p>
+          <a href="pages/servicios.html" class="service-link">Ver más <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EQUIPO ========== -->
+  <section class="team section" id="equipo">
+    <div class="container">
+      <h2 class="section-title">Nuestro Equipo</h2>
+      <p class="section-subtitle">Profesionales dedicados a tu bienestar</p>
+      <div class="team-grid">
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+          <h3>Dr. Carlos Méndez</h3>
+          <span class="team-specialty">Cardiología</span>
+          <p>15 años de experiencia en enfermedades cardiovasculares.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+          <h3>Dra. Laura Jiménez</h3>
+          <span class="team-specialty">Neurología</span>
+          <p>Especialista en neurología clínica y enfermedades del sistema nervioso.</p>
+        </div>
+        <div class="team-card">
+          <div class="team-avatar"><i class="fas fa-user-md"></i></div>
+          <h3>Dr. Andrés Pérez</h3>
+          <span class="team-specialty">Pediatría</span>
+          <p>Dedicado al cuidado y la salud integral de los niños.</p>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="pages/equipo.html" class="btn btn-primary">Ver todo el equipo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA ========== -->
+  <section class="cta-banner">
+    <div class="container cta-content">
+      <h2>¿Necesitas una consulta?</h2>
+      <p>Agenda tu cita hoy mismo. Estamos disponibles de lunes a sábado.</p>
+      <a href="pages/contacto.html" class="btn btn-white">Contáctanos</a>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><i class="fas fa-heartbeat"></i> MediCos</a>
+        <p>Centro médico especializado comprometido con tu salud y bienestar.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="pages/servicios.html">Servicios</a></li>
+          <li><a href="pages/equipo.html">Equipo</a></li>
+          <li><a href="pages/contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Santo Domingo</p>
+        <p><i class="fas fa-phone"></i> +1 (809) 555-0000</p>
+        <p><i class="fas fa-envelope"></i> info@medicos.com</p>
+      </div>
+      <div class="footer-social">
+        <h4>Redes sociales</h4>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MediCos. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
